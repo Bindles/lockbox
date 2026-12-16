@@ -1,0 +1,21 @@
+[package]
+name = "lockbox"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Application-level attribute encryption with blind indexes shaped like the lockbox gem: AES-256-GCM, associated context, key generation, base64 keys and HMAC blind indexes."
+repository = "https://github.com/Bindles/lockbox"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/lockbox"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+aes-gcm = { version = "0.10" }
+hmac = { version = "0.12" }
+sha2 = { version = "0.10" }
+base64 = { version = "0.22" }
+getrandom = { version = "0.2" }
+thiserror = { version = "2" }
